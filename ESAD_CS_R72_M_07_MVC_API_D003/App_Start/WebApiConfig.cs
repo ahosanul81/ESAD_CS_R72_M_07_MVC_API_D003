@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Net.Http.Headers;
 using System.Web.Http;
 
 namespace ESAD_CS_R72_M_07_MVC_API_D003
@@ -19,6 +20,8 @@ namespace ESAD_CS_R72_M_07_MVC_API_D003
                 routeTemplate: "api/{controller}/{id}",
                 defaults: new { id = RouteParameter.Optional }
             );
+            config.Formatters.XmlFormatter.SupportedMediaTypes.Add(new MediaTypeHeaderValue("Multipart/form-data"));
+
         }
     }
 }

@@ -13,7 +13,7 @@ namespace ESAD_CS_R72_M_07_MVC_API_D003.Migrations
         
         string IMigrationMetadata.Id
         {
-            get { return "202612061627028_ScriptA"; }
+            get { return "202612061739056_ScriptA"; }
         }
         
         string IMigrationMetadata.Source

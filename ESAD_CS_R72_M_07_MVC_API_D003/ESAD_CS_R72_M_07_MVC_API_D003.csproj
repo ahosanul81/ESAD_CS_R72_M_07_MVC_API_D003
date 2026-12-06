@@ -163,14 +163,14 @@
     <Compile Include="Areas\HelpPage\SampleGeneration\TextSample.cs" />
     <Compile Include="Areas\HelpPage\XmlDocumentationProvider.cs" />
     <Compile Include="Controllers\HomeController.cs" />
-    <Compile Include="Controllers\ProductsController.cs" />
+    <Compile Include="Controllers\DevicesController.cs" />
     <Compile Include="Controllers\ValuesController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
-    <Compile Include="Migrations\202612061627028_ScriptA.cs" />
-    <Compile Include="Migrations\202612061627028_ScriptA.Designer.cs">
-      <DependentUpon>202612061627028_ScriptA.cs</DependentUpon>
+    <Compile Include="Migrations\202612061739056_ScriptA.cs" />
+    <Compile Include="Migrations\202612061739056_ScriptA.Designer.cs">
+      <DependentUpon>202612061739056_ScriptA.cs</DependentUpon>
     </Compile>
     <Compile Include="Migrations\Configuration.cs" />
     <Compile Include="Models\Device.cs" />
@@ -321,8 +321,8 @@
     <Content Include="Scripts\jquery-3.7.0.min.map" />
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="Migrations\202612061627028_ScriptA.resx">
-      <DependentUpon>202612061627028_ScriptA.cs</DependentUpon>
+    <EmbeddedResource Include="Migrations\202612061739056_ScriptA.resx">
+      <DependentUpon>202612061739056_ScriptA.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <PropertyGroup>
